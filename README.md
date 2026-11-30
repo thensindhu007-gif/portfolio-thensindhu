@@ -30,8 +30,8 @@ Data Analytics: Excel, Power BI
 
 ## Experience
 
-**Hyperlynx Infotech:** Web Development Intern (November–December 2025).
-**Deloitte:** Data Analytics Job Simulation.
+- **Hyperlynx Infotech:** Web Development Intern (November–December 2025).
+- **Deloitte:** Data Analytics Job Simulation.
 
 ## Education:
 B.E. Computer Science and Engineering
@@ -39,9 +39,9 @@ Velammal Engineering College, Chennai
 Expected Graduation: 2028 
 
 ## Certifications:
--NPTEL- Cloud Computing 
--NPTEL-Internet of Things
--AWS Academy – 4 Course Badges
+- NPTEL- Cloud Computing 
+- NPTEL-Internet of Things
+- AWS Academy – 4 Course Badges
 
 ## Connect 
 - GitHub: thensindhu007-gif
