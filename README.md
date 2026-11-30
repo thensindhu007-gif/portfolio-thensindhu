@@ -14,13 +14,13 @@ Data Analytics: Excel, Power BI
 
 ## Projects
 
-MetriGuard: Researched Legal Metrology regulations and explored AI-based text extraction and compliance verification for packaged commodity labels. Contributed to the research team; submitted to SIH 2026
+**MetriGuard:** Researched Legal Metrology regulations and explored AI-based text extraction and compliance verification for packaged commodity labels. Contributed to the research team; submitted to SIH 2026
 
-Smart Campus Navigation:Researched CORS/RTK positioning technologies and contributed to prototype development for accurate campus navigation and real-time location visualisation. Associated with IIT Tirupati Hackathon 2026.
+**Smart Campus Navigation:** Researched CORS/RTK positioning technologies and contributed to prototype development for accurate campus navigation and real-time location visualisation. Associated with IIT Tirupati Hackathon 2026.
 
-Road Lane Line Detection: Explored image processing and developed a computer vision system to detect and highlight road lane markings from images or videos. Focused on road awareness and driver-assistance applications.
+**Road Lane Line Detection:** Explored image processing and developed a computer vision system to detect and highlight road lane markings from images or videos. Focused on road awareness and driver-assistance applications.
 
-Plagiarism Checker: A software application designed to compare text files and identify similar or duplicate content through automated text comparison.
+**Plagiarism Checker:** A software application designed to compare text files and identify similar or duplicate content through automated text comparison.
 
 ## Hackathon Contributions
 
@@ -39,9 +39,9 @@ Velammal Engineering College, Chennai
 Expected Graduation: 2028 
 
 ## Certifications:
-NPTEL- Cloud Computing 
-NPTEL-Internet of Things
-AWS Academy – 4 Course Badges
+-NPTEL- Cloud Computing 
+-NPTEL-Internet of Things
+-AWS Academy – 4 Course Badges
 
 ## Connect 
 - GitHub: thensindhu007-gif
