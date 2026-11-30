@@ -44,5 +44,5 @@ NPTEL-Internet of Things
 AWS Academy – 4 Course Badges
 
 ## Connect 
-GitHub: thensindhu007-gif
-LinkedIn: Thensindhu M
+- GitHub: thensindhu007-gif
+- LinkedIn: Thensindhu M
