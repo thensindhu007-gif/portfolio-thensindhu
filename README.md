@@ -34,9 +34,9 @@ Data Analytics: Excel, Power BI
 - **Deloitte:** Data Analytics Job Simulation.
 
 ## Education:
-B.E. Computer Science and Engineering
-Velammal Engineering College, Chennai
-Expected Graduation: 2028 
+**B.E. Computer Science and Engineering**  
+Velammal Engineering College, Chennai  
+Expected Graduation: 2028
 
 ## Certifications:
 - NPTEL- Cloud Computing 
